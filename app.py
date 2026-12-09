@@ -10,5 +10,9 @@ def home():
 def about():
     return "This is a Flask Web Application."
 
+@app.route('/contact')
+def contact():
+    return "Contact Us - DevOps Project"
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
