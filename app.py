@@ -10,11 +10,11 @@ def home():
     <p>Name: Chandan Tiwari</p>
     <p>Course: B.TECH CSE</p>
 
-
-
 @app.route('/course')
 def course():
-    return "<h2>Course: Computer Scinece Engineering</h2>
+    return "<h2>Course: Computer Science Engineering</h2>"
+
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
